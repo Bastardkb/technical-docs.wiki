@@ -16,6 +16,7 @@ Controller | Pin-compatible | Flash size | Vbus detection | Notes
 [Elite-Pi](https://docs.keeb.io/elite-pi-guide) | Yes | 2MB | Yes |
 [Sea-picro](https://github.com/joshajohnson/sea-picro) | Yes | 16MB | Yes | [One-button Reset / Bootloader circuit](https://github.com/joshajohnson/sea-picro#one-button-reset--bootloader-circuit)
 [Frood](https://github.com/piit79/Frood) | Unconfirmed (not tested yet) | 2MB | Yes |
+[0xCB Helios](https://github.com/0xCB-dev/0xCB-Helios) | Unconfirmed (not tested yet) | 16MB | Yes | Also with a One-button Reset / Bootloader circuit. Available at [Keeb Supply](https://keeb.supply/products/0xcb-helios)
 [Liatris](https://splitkb.com/products/liatris) | Unconfirmed (not tested yet) | 16MB | Yes | Also with a One-button Reset / Bootloader circuit. Not available yet.
 [SparkFun Pro Micro - RP2040](https://www.sparkfun.com/products/18288) | No* (correct pinout, but no bottom row) | 16MB | No | The QWIIC connector causes tolerance issues with the BKB adapter, and the reset buttons collide with the pin headers
 [Adafruit KB2040 - RP2040 Kee Boar Driver](https://www.adafruit.com/product/5302) | No (different pinout) | 8MB | No |
