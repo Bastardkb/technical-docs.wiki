@@ -13,18 +13,18 @@ They are using the [RP2040 microcontroller chip](https://www.raspberrypi.com/pro
 Controller | Pin-compatible | Flash size | Vbus detection | Notes
 ---------- | -------------- | ---------- | -------------- | -----
 [0xB2 Splinky](https://github.com/plut0nium/0xB2/) | Yes | _varies_ (up to 16MB) | Yes | Included in [Bastard Keyboards](https://bastardkb.com) kits
-[Elite-Pi](https://docs.keeb.io/elite-pi-guide) | Yes | 2MB | Yes | Available at [SplitKB](https://splitkb.com/collections/featured-products/products/elite-pi)
-[Sea-picro](https://github.com/joshajohnson/sea-picro) | Yes | 16MB | Yes | [One-button Reset / Bootloader circuit](https://github.com/joshajohnson/sea-picro#one-button-reset--bootloader-circuit)
-[Frood](https://github.com/piit79/Frood) | Unconfirmed (not tested yet) | 2MB | Yes |
-[0xCB Helios](https://github.com/0xCB-dev/0xCB-Helios) | Unconfirmed (not tested yet) | 16MB | Yes | Also with a One-button Reset / Bootloader circuit, and with ESD protection. Available at [Keeb Supply](https://keeb.supply/products/0xcb-helios).
-[Liatris](https://splitkb.com/products/liatris) | Unconfirmed (not tested yet) | 16MB | Yes | Available at [SplitKB](https://splitkb.com/collections/featured-products/products/liatris).
-[SparkFun Pro Micro - RP2040](https://www.sparkfun.com/products/18288) | No* (correct pinout, but no bottom row) | 16MB | No | The QWIIC connector causes tolerance issues with the BKB adapter, and the reset buttons collide with the pin headers
-[Adafruit KB2040 - RP2040 Kee Boar Driver](https://www.adafruit.com/product/5302) | No (different pinout) | 8MB | No |
-[Blok](https://peg.software/docs/blok) | No (different pinout, namely i2c pins) | 16MB | Unspecified |
+[Elite-Pi](https://docs.keeb.io/elite-pi-guide) | Yes | 2MB | Yes | Optionally, 2 extra GPIO pins can be exposed by setting jumpers on the Elite-Pi for a total of 25 GPIO.
+[Sea-Picro EXT](https://github.com/joshajohnson/sea-picro) | Yes | 16MB | Yes | [One-button Reset / Bootloader circuit](https://github.com/joshajohnson/sea-picro#one-button-reset--bootloader-circuit). <br />Has an extra 5V level-shifted pin (GPIO 25) broken out.
+[Frood](https://github.com/piit79/Frood) | Yes | 2MB | Yes |
+[0xCB Helios](https://github.com/0xCB-dev/0xCB-Helios) | Yes | 16MB | Yes | Has a One-button Reset / Bootloader circuit, and ESD protection. <br />Available at [Keeb Supply](https://keeb.supply/products/0xcb-helios). <br />Has an extra 5V level-shifted pin (GPIO 25) broken out.
+[Liatris](https://splitkb.com/products/liatris) | Yes | 16MB | Yes | Available at [SplitKB](https://splitkb.com/collections/featured-products/products/liatris).
+[SparkFun Pro Micro - RP2040](https://www.sparkfun.com/products/18288) | No* | 16MB | No | Pinout matches, but no bottom row. <br />The reset buttons collide with pin headers when installed face-down. <br />USB-C receptacle is top-mounted.
+[Adafruit KB2040 - RP2040 Kee Boar Driver](https://www.adafruit.com/product/5302) | No | 8MB | No | Different pinout, no bottom row. <br />USB-C receptacle is top-mounted. |
+[Blok](https://peg.software/docs/blok) | No | 16MB | Unspecified | Different i2c pins, no bottom row. |
 
 ## Firmware compatibility
 
-All controllers above marked as pin-compatible, and using the same second-stage bootloader as the Splinky) should be compatible out-of-the-box with the [Bastard Keyboard firmwares](https://github.com/bastardkb/bastardkb-qmk/releases) targeting the Splinky v3, _ie._ `splinky_3` firmwares.
+All controllers above marked as pin-compatible, and using the QMK default `W25Q080` second-stage bootloader, should be compatible out-of-the-box with the [Bastard Keyboard firmwares](https://github.com/bastardkb/bastardkb-qmk/releases) targeting the Splinky v3, _ie._ `splinky_3` firmwares.
 
 ### Bootloader
 
