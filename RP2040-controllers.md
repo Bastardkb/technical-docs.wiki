@@ -17,7 +17,7 @@ Controller | Pin-compatible | Flash size | Vbus detection | Notes
 [Sea-Picro EXT](https://github.com/joshajohnson/sea-picro) | Yes | 16MB | Yes | [One-button Reset / Bootloader circuit](https://github.com/joshajohnson/sea-picro#one-button-reset--bootloader-circuit). <br />Has an extra 5V level-shifted pin (GPIO 25) broken out.
 [Frood](https://github.com/piit79/Frood) | Yes | 2MB | Yes |
 [0xCB Helios](https://github.com/0xCB-dev/0xCB-Helios) | Yes | 16MB | Yes | Has a One-button Reset / Bootloader circuit, and ESD protection. <br />Available at [Keeb Supply](https://keeb.supply/products/0xcb-helios). <br />Has an extra 5V level-shifted pin (GPIO 25) broken out.
-[Liatris](https://splitkb.com/products/liatris) | Yes | 16MB | Yes | Available at [SplitKB](https://splitkb.com/collections/featured-products/products/liatris).
+[Liatris](https://splitkb.com/products/liatris) | Yes | 16MB | Yes | Available at [splitkb.com](https://splitkb.com/collections/featured-products/products/liatris).
 [SparkFun Pro Micro - RP2040](https://www.sparkfun.com/products/18288) | No* | 16MB | No | Pinout matches, but no bottom row. <br />The reset buttons collide with pin headers when installed face-down. <br />USB-C receptacle is top-mounted.
 [Adafruit KB2040 - RP2040 Kee Boar Driver](https://www.adafruit.com/product/5302) | No | 8MB | No | Different pinout, no bottom row. <br />USB-C receptacle is top-mounted. |
 [Blok](https://peg.software/docs/blok) | No | 16MB | Unspecified | Different i2c pins, no bottom row. |
